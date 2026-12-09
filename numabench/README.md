@@ -18,7 +18,7 @@ Flags:
 - `-live` live heap in GB, `-secs` measurement time, `-swap` replace percentage (0 = no allocation
   after the build), `-gogc` GC percent, `-tag` label copied into the output.
 - `-local` each worker only uses the trees it built itself.
-- `-pinthreads` (Windows) locks each worker to its OS thread and binds it to node `w % n`, with
+- `-pinthreads` (Windows, Linux) locks each worker to its OS thread and binds it to node `w % n`, with
   `n` from `-pinnodes` (0 = all nodes) and `-pinrel` as a CPU subset mask within the node.
 
 Layouts used in #78044 (Windows, 2 nodes with 28 logical CPUs each):

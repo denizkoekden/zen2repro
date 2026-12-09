@@ -47,7 +47,7 @@ func main() {
 	gogc := flag.Int("gogc", 100, "GC percent")
 	pinRel := flag.Uint64("pinrel", 0, "subset mask of CPUs within the node (0 = all)")
 	pinNodes := flag.Int("pinnodes", 0, "pin worker w to node w % n (0 = all nodes)")
-	pin := flag.Bool("pinthreads", false, "pin each worker thread to a NUMA node (Windows)")
+	pin := flag.Bool("pinthreads", false, "pin each worker thread to a NUMA node (Windows, Linux)")
 	local := flag.Bool("local", false, "each worker only uses the trees it built itself")
 	flag.Parse()
 
